@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background-image: url("/unnamed.jpg");
+  background-size: cover;
+
+}
+.swap{
+  transform: translate(-50%,-150%);
+
+}
